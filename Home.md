@@ -10,6 +10,7 @@ The branch layout is as follows:
 
 ```
 # create a new branch based on hmg-base-fork
+# this is required to not merge all other work between stable release and fork point
 git switch hmg-base-fork
 git switch -c patch/ingress-tls-fix
 
