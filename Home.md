@@ -18,8 +18,9 @@ git switch -c patch/ingress-tls-fix
 git remote add revolyssup https://github.com/Revolyssup/apisix-ingress-controller.git
 git fetch revolyssup
 
-# pick the first and last commit in a feature branch; or the commits the branch doesn't have yet
-git cherry-pick faaf7bb30211b9ba7d4394828e5d6c061cb4e1ba..c33fd1789458dc618cc78a740fbfd6ef1eb99a47
+# pick the merge-base (NOT the first commit) and last commit in a feature branch; or the commits the branch doesn't have yet
+# the first commit will not be cherry-picked
+git cherry-pick bca0d1da5e0d721ff7c94555821db55dd2659504..c33fd1789458dc618cc78a740fbfd6ef1eb99a47
 
 # and push the branch
 git push origin HEAD
